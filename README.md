@@ -1,7 +1,9 @@
 
 # Calculadora Full Stack
 
+<p align="center">
 <img width="385" height="575" alt="image" src="https://github.com/user-attachments/assets/3c7090d1-c7de-4fdd-8495-e29ecbc4cfce" />
+</p>
 
 ## Sobre o projeto
 
