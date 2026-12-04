@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Calculadora.Web/Calculadora.Web.csproj" />
+  <Project Path="Calculadora/Calculadora.csproj" />
+</Solution>
